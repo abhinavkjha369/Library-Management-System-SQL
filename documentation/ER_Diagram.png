@@ -1,1 +1,26 @@
-
+Members
+---------
+member_id (PK)
+name
+email
+phone
+      |
+      | FK
+      |
+Borrow_Record
+-------------
+borrow_id (PK)
+member_id
+book_id
+borrow_date
+return_date
+      |
+      | FK
+      |
+Books
+---------
+book_id (PK)
+title
+author
+category
+available
